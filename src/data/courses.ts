@@ -44,7 +44,7 @@ export const courses: Course[] = [
     id: '2',
     title: 'Protocolo 89: Scripts Exactos',
     thumbnail:
-      'https://i.ibb.co/NnVXzwkL/Captura-de-Tela-2026-12-07-a-s-21-45-31.png',
+      'https://ssplan.shop/wp-content/uploads/2026/12/geralt-heart-1137259_1920-1.jpg',
     link: 'https://scriptsexatos.vercel.app/',
     items: [
       {
