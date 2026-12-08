@@ -66,58 +66,5 @@ export const courses: Course[] = [
         url: 'https://comprarplanseguro.shop/15-maneras/'
       }
     ]
-  },
-  {
-    id: '3',
-    title: 'MANUAL CONFIDENCIAL - PDE',
-    thumbnail:
-      'https://comprarplanseguro.shop/wp-content/uploads/2025/06/imagem_gerada-2025-06-11T090923.835.png',
-    link: 'https://comprarplanseguro.shop/protocolo/',
-    items: [
-      {
-        id: '3-1',
-        title: 'Los 7 Disparadores de Obsesión',
-        type: 'video',
-        url: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
-      },
-      {
-        id: '3-2',
-        title: '21 Frases de Dominancia',
-        type: 'pdf',
-        url: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf'
-      },
-      {
-        id: '3-3',
-        title: 'Acceder al Protocolo',
-        type: 'link',
-        url: 'https://comprarplanseguro.shop/protocolo/'
-      }
-    ]
-  },
-  {
-    id: '4',
-    title: 'BLINDAJE EMOCIONAL',
-    thumbnail: 'https://i.ibb.co/cKY8gznp/Editedimage-1766799871174.png',
-    link: 'https://comprarplanseguro.shop/blindaje/',
-    items: [
-      {
-        id: '4-1',
-        title: 'Blindaje Total de Relación',
-        type: 'video',
-        url: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
-      },
-      {
-        id: '4-2',
-        title: 'Inmunidad Contra Otros Hombres',
-        type: 'pdf',
-        url: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf'
-      },
-      {
-        id: '4-3',
-        title: 'Acceder al Sistema',
-        type: 'link',
-        url: 'https://comprarplanseguro.shop/blindaje/'
-      }
-    ]
   }
 ];
