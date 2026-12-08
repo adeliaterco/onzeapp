@@ -1,5 +1,5 @@
 import { courses } from '../data/courses';
-import { Moon, Sun, LogOut } from 'lucide-react';
+import { Moon, Sun, LogOut, Clock, MessageCircle } from 'lucide-react';
 
 interface DashboardProps {
   onSelectCourse: (url: string) => void;
@@ -58,6 +58,49 @@ export default function Dashboard({ onSelectCourse, onLogout, theme, onToggleThe
 
       {/* Grid de Cursos Mobile First */}
       <main className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-12">
+
+        {/* Banner de Bienvenida — Programa Elite */}
+        <section className="mb-8 sm:mb-10 rounded-2xl overflow-hidden border border-amber-200/70 dark:border-amber-500/30 bg-gradient-to-br from-amber-50 via-white to-orange-50 dark:from-amber-950/40 dark:via-gray-800 dark:to-gray-800 shadow-lg">
+          <div className="p-5 sm:p-8">
+            <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 mb-3">
+              PROGRAMA ELITE DE RECONQUISTA
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-black text-gray-900 dark:text-white leading-tight mb-2">
+              Bienvenido al Programa Elite
+            </h2>
+            <p className="text-gray-600 dark:text-gray-300 text-sm sm:text-base leading-relaxed mb-5">
+              No estás aquí por casualidad. Estás aquí porque sabes que algo necesita cambiar — y rápido. Aquí dentro vas a descubrir exactamente qué piensa ella cuando te ve, por qué se aleja cuando te acercas y cuál es el código comportamental que necesitas romper para transformar esta dinámica para siempre.
+            </p>
+            <div className="grid sm:grid-cols-2 gap-3 sm:gap-4">
+              <div className="flex gap-3 bg-white/70 dark:bg-gray-900/50 border border-amber-200/60 dark:border-amber-500/20 rounded-xl p-4">
+                <Clock className="w-5 h-5 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-bold text-sm text-gray-900 dark:text-white mb-1">
+                    Información crítica
+                  </p>
+                  <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Lo que vas a recibir no es un formulario genérico. Es un diagnóstico quirúrgico de tu situación. Voy a analizar cada detalle de tu caso: tu historial, tus patrones, las contradicciones, el timing, todo. Este proceso puede tomar hasta 2 horas. No es prisa. Es precisión.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-3 bg-white/70 dark:bg-gray-900/50 border border-amber-200/60 dark:border-amber-500/20 rounded-xl p-4">
+                <MessageCircle className="w-5 h-5 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-bold text-sm text-gray-900 dark:text-white mb-1">
+                    Atención personalizada por WhatsApp
+                  </p>
+                  <p className="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Tan pronto como termine el análisis, vas a recibir mi contacto directo por WhatsApp para tu caso específico. Nada genérico. Nada que ya hayas intentado.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <p className="mt-5 text-center font-black tracking-wide text-amber-700 dark:text-amber-300 text-sm sm:text-base">
+              AGUARDA — PRONTO INICIAMOS TU ATENCIÓN
+            </p>
+          </div>
+        </section>
+
         <div className="responsive-grid">
           {courses.map((course) => (
             <div
